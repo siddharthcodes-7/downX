@@ -1,0 +1,8 @@
+/target/
+*.exe
+*.pdb
+*.db
+*.db-wal
+*.db-shm
+*.part
+*.downx.part
